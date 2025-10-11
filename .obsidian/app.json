@@ -1,1 +1,7 @@
-{}
+{
+  "newFileLocation": "root",
+  "newFileFolderPath": "images ",
+  "useMarkdownLinks": true,
+  "attachmentFolderPath": "images",
+  "newLinkFormat": "relative"
+}
