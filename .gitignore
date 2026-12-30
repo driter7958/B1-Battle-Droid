@@ -1,0 +1,9 @@
+# Secrets: an API key must never reach GitHub.
+# (The real .env lives outside this repo. This is a safety net.)
+.env
+.env.*
+
+# Python's installed packages and cache files
+.venv/
+venv/
+__pycache__/
